@@ -1,0 +1,7 @@
+2e9d7ca4cc41dabbc6bc712c1c3c6f83  data/gene1.faa
+91a5f74eb3af82a0278674e6fbb90b57  data/gene2.faa
+a34e093c62d0dff2b6ed9c60b0455e7a  data/gene3.faa
+2c0caed1f099da624519df4c9602948c  data/gene4.faa
+21c7a16210d4303cf9948c8338b52d0f  data/gene5.faa
+7147fe2d9f6ae0eb5ea40c4f5a7c32c3  concat_alignments.py
+40a8b058f5895f8e68d2e2b561a56e73  rooted_tree.py
