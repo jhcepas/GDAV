@@ -1,0 +1,9 @@
+587059d8110bb502761550d084031c4b  data/8dik_A.pdb
+e9bd9174a624a3efc14dd317e953039b  data/apply_matrix.py
+2f483d218cc64308474a2857dfa2c24e  data/model_confidence.py
+701eb7133656dcdefd1e201074ed70e5  data/pocket_compare.py
+ef2236902e280d3c14e8e374843fae24  data/query_MCP.faa
+bb12ff9faddeaf1498e2a846201e2df5  data/query_model_colabfold.a3m
+608d3fdccc9816504b53ec05d1305b94  data/query_model_colabfold_pae.json
+7991dbbb1f646d320a9607930ba3b511  data/query_model_colabfold.pdb
+28fb2ff9415f3e21aeed34f83b854b95  data/query_model_esmfold2.cif
